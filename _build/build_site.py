@@ -41,7 +41,7 @@ SYMBOLS = {"USD": "$", "EUR": "€", "GBP": "£"}
 # The app's Shopify App Store page. Empty until the listing is approved: the
 # hero then offers early access by email instead of an install button.
 SHOPIFY_LISTING = ""
-EARLY_ACCESS = "mailto:info@wave-3.com?subject=Delta%20Point%20early%20access"
+EARLY_ACCESS = "mailto:hello@deltapoint.io?subject=Delta%20Point%20early%20access"
 
 # Menu: (label, href, shown on phones). Guides and tools go on /resources/, not here.
 NAV = [("Features", "/#features", False), ("Pricing", "/#pricing", True),
@@ -90,7 +90,7 @@ def footer_html() -> str:
             "        <strong>Delta Point by Wave3, d. o. o.</strong><br>\n"
             "        Einspielerjeva ulica 13, 1000 Ljubljana, Slovenia<br>\n"
             "        Reg. no. 9022163000 &middot; VAT ID SI62933671<br>\n"
-            "        <a href=\"mailto:info@wave-3.com\">info@wave-3.com</a>\n"
+            "        <a href=\"mailto:hello@deltapoint.io\">hello@deltapoint.io</a>\n"
             "      </address>\n"
             "      <div class=\"footer-links\">\n" + links + "\n      </div>\n    </div>\n  </footer>")
 
