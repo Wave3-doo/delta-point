@@ -150,18 +150,8 @@
   <link rel="stylesheet" href="/assets/site.css">
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-    @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) {
-        --bg: #0F1017; --surface: #1A1B25; --surface-alt: #22232F; --text: #E8E9F0;
-        --text-secondary: #A0A3B5; --text-sec: #A0A3B5; --text-muted: #8E91A6; --border: #2C2D3A;
-        --brand-bg: #1E1F3A; --green-bg: #0D2818; color-scheme: dark;
-      }
-    }
-    :root[data-theme="dark"] {
-      --bg: #0F1017; --surface: #1A1B25; --surface-alt: #22232F; --text: #E8E9F0;
-      --text-secondary: #A0A3B5; --text-sec: #A0A3B5; --text-muted: #8E91A6; --border: #2C2D3A;
-      --brand-bg: #1E1F3A; --green-bg: #0D2818; color-scheme: dark;
-    }
+    /* Light only, like every other page: the hero screenshot is the light dashboard. */
+    :root { color-scheme: light; }
     html { scroll-behavior: smooth; scroll-padding-top: 72px; }
     body { line-height: 1.6; -webkit-font-smoothing: antialiased; }
     a { color: var(--brand); }
