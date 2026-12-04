@@ -90,7 +90,8 @@ def footer_html() -> str:
             "        <strong>Delta Point by Wave3, d. o. o.</strong><br>\n"
             "        Einspielerjeva ulica 13, 1000 Ljubljana, Slovenia<br>\n"
             "        Reg. no. 9022163000 &middot; VAT ID SI62933671<br>\n"
-            "        <a href=\"mailto:hello@deltapoint.io\">hello@deltapoint.io</a>\n"
+            "        <a href=\"mailto:hello@deltapoint.io\">hello@deltapoint.io</a><br>\n"
+            f"        &copy; {dt.date.today().year} Delta Point by Wave3, d. o. o.\n"
             "      </address>\n"
             "      <div class=\"footer-links\">\n" + links + "\n      </div>\n    </div>\n  </footer>")
 
